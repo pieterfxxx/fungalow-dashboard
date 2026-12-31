@@ -7,21 +7,21 @@
         "current": {
             "temperature": 13.2,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 25.7,
-            "wind_direction_degrees": 355,
+            "wind_speed": 21.2,
+            "wind_direction_degrees": 1,
             "wind_direction": "N",
-            "wind_gusts": 43.2,
+            "wind_gusts": 34.2,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 12.6,
-            "temp_max": 14.2,
+            "temp_min": 13.0,
+            "temp_max": 14.4,
             "rain_probability": 28,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Baleal Zuid": {
         "coordinates": {
@@ -31,21 +31,21 @@
         "current": {
             "temperature": 13.2,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 25.7,
-            "wind_direction_degrees": 355,
+            "wind_speed": 21.2,
+            "wind_direction_degrees": 1,
             "wind_direction": "N",
-            "wind_gusts": 43.2,
+            "wind_gusts": 34.2,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 12.6,
-            "temp_max": 14.2,
+            "temp_min": 13.0,
+            "temp_max": 14.4,
             "rain_probability": 28,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Supertubos": {
         "coordinates": {
@@ -55,21 +55,21 @@
         "current": {
             "temperature": 13.2,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 25.7,
-            "wind_direction_degrees": 355,
+            "wind_speed": 21.2,
+            "wind_direction_degrees": 1,
             "wind_direction": "N",
-            "wind_gusts": 43.2,
+            "wind_gusts": 34.2,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 12.6,
-            "temp_max": 14.2,
+            "temp_min": 13.0,
+            "temp_max": 14.4,
             "rain_probability": 15,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "São Bernardino": {
         "coordinates": {
@@ -77,23 +77,23 @@
             "lon": -9.3467045
         },
         "current": {
-            "temperature": 13.0,
+            "temperature": 12.4,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 25.0,
-            "wind_direction_degrees": 354,
+            "wind_speed": 16.9,
+            "wind_direction_degrees": 1,
             "wind_direction": "N",
-            "wind_gusts": 45.4,
+            "wind_gusts": 30.2,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 11.7,
-            "temp_max": 14.2,
+            "temp_min": 12.1,
+            "temp_max": 14.3,
             "rain_probability": 25,
             "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Valmitão": {
         "coordinates": {
@@ -101,23 +101,23 @@
             "lon": -9.3468292
         },
         "current": {
-            "temperature": 13.2,
+            "temperature": 11.9,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 21.5,
-            "wind_direction_degrees": 351,
+            "wind_speed": 11.2,
+            "wind_direction_degrees": 358,
             "wind_direction": "N",
-            "wind_gusts": 41.8,
+            "wind_gusts": 22.3,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.8,
-            "temp_max": 14.1,
+            "temp_min": 11.7,
+            "temp_max": 14.3,
             "rain_probability": 15,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Santa Rita Noord": {
         "coordinates": {
@@ -125,23 +125,23 @@
             "lon": -9.3581049
         },
         "current": {
-            "temperature": 13.5,
-            "weather_code": 3,
-            "is_day": 1,
-            "weather": "Bewolkt",
-            "wind_speed": 20.4,
-            "wind_direction_degrees": 351,
+            "temperature": 11.9,
+            "weather_code": 2,
+            "is_day": 0,
+            "weather": "Half bewolkt",
+            "wind_speed": 11.5,
+            "wind_direction_degrees": 4,
             "wind_direction": "N",
-            "wind_gusts": 41.0,
+            "wind_gusts": 22.0,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.5,
-            "temp_max": 14.3,
+            "temp_min": 11.6,
+            "temp_max": 14.5,
             "rain_probability": 15,
             "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Santa Cruz Centro": {
         "coordinates": {
@@ -149,23 +149,23 @@
             "lon": -9.3800249
         },
         "current": {
-            "temperature": 13.5,
-            "weather_code": 3,
-            "is_day": 1,
-            "weather": "Bewolkt",
-            "wind_speed": 20.4,
-            "wind_direction_degrees": 351,
+            "temperature": 11.9,
+            "weather_code": 2,
+            "is_day": 0,
+            "weather": "Half bewolkt",
+            "wind_speed": 11.5,
+            "wind_direction_degrees": 4,
             "wind_direction": "N",
-            "wind_gusts": 41.0,
+            "wind_gusts": 22.0,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.5,
-            "temp_max": 14.3,
+            "temp_min": 11.6,
+            "temp_max": 14.5,
             "rain_probability": 10,
             "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Praia do Peralta": {
         "coordinates": {
@@ -173,23 +173,23 @@
             "lon": -9.340824603944416
         },
         "current": {
-            "temperature": 13.2,
+            "temperature": 11.9,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 21.5,
-            "wind_direction_degrees": 351,
+            "wind_speed": 11.2,
+            "wind_direction_degrees": 358,
             "wind_direction": "N",
-            "wind_gusts": 41.8,
+            "wind_gusts": 22.3,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.8,
-            "temp_max": 14.1,
+            "temp_min": 11.7,
+            "temp_max": 14.3,
             "rain_probability": 10,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Praia do Areal Sul": {
         "coordinates": {
@@ -197,23 +197,23 @@
             "lon": -9.3372809
         },
         "current": {
-            "temperature": 13.0,
+            "temperature": 12.4,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 25.0,
-            "wind_direction_degrees": 354,
+            "wind_speed": 16.9,
+            "wind_direction_degrees": 1,
             "wind_direction": "N",
-            "wind_gusts": 45.4,
+            "wind_gusts": 30.2,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 11.7,
-            "temp_max": 14.2,
+            "temp_min": 12.1,
+            "temp_max": 14.3,
             "rain_probability": 10,
             "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Porto Dinheiro": {
         "coordinates": {
@@ -221,23 +221,23 @@
             "lon": -9.3444491
         },
         "current": {
-            "temperature": 13.2,
+            "temperature": 11.9,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 21.5,
-            "wind_direction_degrees": 351,
+            "wind_speed": 11.2,
+            "wind_direction_degrees": 358,
             "wind_direction": "N",
-            "wind_gusts": 41.8,
+            "wind_gusts": 22.3,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.8,
-            "temp_max": 14.1,
+            "temp_min": 11.7,
+            "temp_max": 14.3,
             "rain_probability": 10,
             "rain_mm": 0.1
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Lisboa": {
         "coordinates": {
@@ -245,23 +245,23 @@
             "lon": -9.1348611
         },
         "current": {
-            "temperature": 12.9,
+            "temperature": 12.6,
             "weather_code": 1,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Overwegend helder",
-            "wind_speed": 5.6,
-            "wind_direction_degrees": 333,
-            "wind_direction": "NNW",
-            "wind_gusts": 18.0,
+            "wind_speed": 9.7,
+            "wind_direction_degrees": 360,
+            "wind_direction": "N",
+            "wind_gusts": 23.0,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.0,
-            "temp_max": 14.6,
-            "rain_probability": 3,
+            "temp_min": 10.1,
+            "temp_max": 15.0,
+            "rain_probability": 0,
             "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Nazaré": {
         "coordinates": {
@@ -269,23 +269,23 @@
             "lon": -9.0848889
         },
         "current": {
-            "temperature": 13.1,
+            "temperature": 12.6,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 20.4,
-            "wind_direction_degrees": 351,
+            "wind_speed": 14.8,
+            "wind_direction_degrees": 359,
             "wind_direction": "N",
-            "wind_gusts": 39.6,
+            "wind_gusts": 26.6,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 11.4,
-            "temp_max": 13.8,
+            "temp_min": 12.2,
+            "temp_max": 14.0,
             "rain_probability": 30,
-            "rain_mm": 0.5
+            "rain_mm": 0.2
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "São Martinho do Porto": {
         "coordinates": {
@@ -293,23 +293,23 @@
             "lon": -9.1381667
         },
         "current": {
-            "temperature": 12.8,
+            "temperature": 12.5,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 20.8,
-            "wind_direction_degrees": 350,
+            "wind_speed": 15.5,
+            "wind_direction_degrees": 356,
             "wind_direction": "N",
-            "wind_gusts": 40.3,
+            "wind_gusts": 28.1,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 11.2,
-            "temp_max": 13.9,
+            "temp_min": 12.0,
+            "temp_max": 14.1,
             "rain_probability": 43,
-            "rain_mm": 1.2
+            "rain_mm": 0.4
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     },
     "Foz do Arelho": {
         "coordinates": {
@@ -317,22 +317,22 @@
             "lon": -9.2261111
         },
         "current": {
-            "temperature": 13.0,
+            "temperature": 12.3,
             "weather_code": 2,
-            "is_day": 1,
+            "is_day": 0,
             "weather": "Half bewolkt",
-            "wind_speed": 22.1,
-            "wind_direction_degrees": 353,
+            "wind_speed": 14.4,
+            "wind_direction_degrees": 357,
             "wind_direction": "N",
-            "wind_gusts": 44.3,
+            "wind_gusts": 27.0,
             "precipitation": 0.0
         },
         "today": {
-            "temp_min": 10.9,
-            "temp_max": 14.3,
+            "temp_min": 11.8,
+            "temp_max": 14.2,
             "rain_probability": 18,
-            "rain_mm": 0.5
+            "rain_mm": 0.0
         },
-        "updated": "2026-12-31T10:30"
+        "updated": "2026-12-31T18:30"
     }
 }
